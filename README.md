@@ -1,6 +1,8 @@
 # Debuggy: Your Rubber Ducky Consulting Bug Detective
 A debugging assistant inside a [learn-to-code game](https://github.com/yanamal/JSWorld) which helps players debug by understanding, not by guessing or memorizing.
 
+<img width="441" height="388" alt="debuggy_screenshot" src="https://github.com/user-attachments/assets/721e6bb4-609f-4c56-800f-89002256cf1d" />
+
 ## Overview
 
 Conceptually, Debuggy works by collaboratively building out a 
